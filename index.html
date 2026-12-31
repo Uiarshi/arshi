@@ -55,6 +55,7 @@
 
         <nav class="site-nav" aria-label="Sections">
           <a href="#work">Work</a>
+          <a href="#repos">Repos</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -219,10 +220,40 @@
         </div>
       </section>
 
-      <section class="section about" id="about" data-theme="light" aria-labelledby="about-title">
+      <section class="section repos" id="repos" aria-labelledby="repos-title">
         <div class="container">
           <div class="sec-head">
             <span class="sec-head__no">02</span>
+            <span class="sec-head__label">Repositories</span>
+            <span class="sec-head__rule" aria-hidden="true"></span>
+            <span class="sec-head__meta" aria-hidden="true">EVERYTHING PUBLIC</span>
+          </div>
+
+          <div class="repos__intro">
+            <h2 class="section-title" id="repos-title" data-reveal>Every public repo, <em>one place.</em></h2>
+            <p class="repos__lead" data-reveal style="--d: 100ms">Pulled live from GitHub and linked — originals first, forks after, with the language and the last push.</p>
+          </div>
+
+          <div class="repo-grid" id="repo-grid" aria-live="polite">
+            <div class="repo repo--skeleton" aria-hidden="true"></div>
+            <div class="repo repo--skeleton" aria-hidden="true"></div>
+            <div class="repo repo--skeleton" aria-hidden="true"></div>
+            <div class="repo repo--skeleton" aria-hidden="true"></div>
+            <div class="repo repo--skeleton" aria-hidden="true"></div>
+            <div class="repo repo--skeleton" aria-hidden="true"></div>
+          </div>
+
+          <div class="repos__foot" data-reveal>
+            <span class="repos__note" id="repo-note">Loading repositories…</span>
+            <a class="card__link" href="https://github.com/Uiarshi?tab=repositories" target="_blank" rel="noopener">View all on GitHub <span aria-hidden="true" class="card__arrow">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" data-theme="light" aria-labelledby="about-title">
+        <div class="container">
+          <div class="sec-head">
+            <span class="sec-head__no">03</span>
             <span class="sec-head__label">About</span>
             <span class="sec-head__rule" aria-hidden="true"></span>
             <span class="sec-head__meta" aria-hidden="true">WHO IS BEHIND THIS</span>
@@ -256,7 +287,7 @@
 
       <section class="section contact" id="contact" aria-labelledby="contact-title">
         <div class="container contact__in">
-          <span class="contact__kicker">03 — SAY HELLO</span>
+          <span class="contact__kicker">04 — SAY HELLO</span>
           <h2 class="contact__title" id="contact-title" data-reveal>Have an idea? <em>Let's build it.</em></h2>
           <p class="contact__lead" data-reveal style="--d: 90ms">For collaboration, project ideas or a quick question, the fastest way to reach me is an Instagram DM.</p>
           <div class="contact__actions" data-reveal style="--d: 160ms">
@@ -298,5 +329,6 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <script src="assets/app.js" defer></script>
+    <script src="assets/repos.js" defer></script>
   </body>
 </html>

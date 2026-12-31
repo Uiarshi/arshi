@@ -24,9 +24,20 @@ A monochrome single page built with plain HTML, CSS and JavaScript — no framew
 | `index.html` | The whole page: header, hero, marquee, work, about, contact, footer |
 | `assets/style.css` | Design tokens, layout, animation and the `magic-off` overrides |
 | `assets/app.js` | Magic toggle, typewriter, stars & dust, scroll reveal, header logic, tilt, magnetics, cursor, copy link |
+| `assets/repos.js` | Repositories section: reads the GitHub API for every public repo of [@Uiarshi](https://github.com/Uiarshi), with a hand-kept fallback |
 | `assets/fonts/` | Space Grotesk 500 / 700 as woff2 + OFL license |
 | `assets/favicon.svg`, `assets/og.jpg` | Favicon and the 1200 × 630 social preview |
 | `.github/workflows/static.yml` | Publishes `main` to GitHub Pages |
+
+## Repositories
+
+The **Repositories** section (between *Selected work* and *About*) pulls every public
+repository of [@Uiarshi](https://github.com/Uiarshi) straight from
+`https://api.github.com/users/Uiarshi/repos` and links each one: name, description,
+language (coloured dot), stars and last push. Originals come first, forks after with a
+small `fork` badge; the profile repo and `.github` are hidden. If the API is rate-limited
+or offline, a hand-written fallback list is rendered instead. Everything links out to
+GitHub, and "View all on GitHub" opens `?tab=repositories`.
 
 ## Run locally
 
